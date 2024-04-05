@@ -1,1 +1,2 @@
 - [Multi GPU training Pinceton](https://github.com/PrincetonUniversity/multi_gpu_training)
+- [Idris Fr. gpu-lightning-multi](http://www.idris.fr/eng/jean-zay/gpu/jean-zay-gpu-lightning-multi-eng.html)
